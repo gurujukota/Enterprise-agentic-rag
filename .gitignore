@@ -1,8 +1,6 @@
 # Environment variables and secrets
 .env
 .env.*
-
-# Allow example configuration
 !.env.example
 
 # Virtual environment
