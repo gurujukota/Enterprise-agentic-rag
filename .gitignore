@@ -1,0 +1,24 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Uploaded files
+uploads/
+
+# Logs and test cache
+*.log
+.pytest_cache/
